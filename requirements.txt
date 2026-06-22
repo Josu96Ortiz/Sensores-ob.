@@ -1,0 +1,12 @@
+streamlit
+pandas
+numpy
+openpyxl
+pygwalker
+sweetviz
+opencv-python-headless
+pillow
+streamlit-pandas-profiling
+ydata-profiling==4.18.4
+dtale
+setuptools
